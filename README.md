@@ -239,6 +239,8 @@ My focus is not just solving individual problems, but recognizing **patterns, co
 
 ## 📊 GitHub Snapshot
 
+**Total Contributions:** 1,643
+
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=Satyakush&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=22d3ee&rank_icon=github" alt="GitHub statistics" />
