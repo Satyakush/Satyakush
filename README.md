@@ -239,8 +239,6 @@ My focus is not just solving individual problems, but recognizing **patterns, co
 
 ## 📊 GitHub Snapshot
 
-**Total Contributions:** 1,643
-
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=Satyakush&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=22d3ee&rank_icon=github" alt="GitHub statistics" />
@@ -248,7 +246,17 @@ My focus is not just solving individual problems, but recognizing **patterns, co
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Satyakush&hide_total_contributions=true&hide_border=true&background=0F172A&ring=38BDF8&fire=22D3EE&currStreakLabel=E2E8F0&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+  <table>
+    <tr>
+      <td align="center" valign="middle" width="30%">
+        <h1>1,643</h1>
+        <b>Total Contributions</b>
+      </td>
+      <td align="center" valign="middle" width="70%">
+        <img src="https://streak-stats.demolab.com?user=Satyakush&hide_total_contributions=true&hide_border=true&background=0F172A&ring=38BDF8&fire=22D3EE&currStreakLabel=E2E8F0&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Current and longest GitHub contribution streak" />
+      </td>
+    </tr>
+  </table>
 </p>
 
 ---
