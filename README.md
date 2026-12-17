@@ -246,17 +246,7 @@ My focus is not just solving individual problems, but recognizing **patterns, co
 </p>
 
 <p align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle" width="30%">
-        <h1>1,643</h1>
-        <b>Total Contributions</b>
-      </td>
-      <td align="center" valign="middle" width="70%">
-        <img src="https://streak-stats.demolab.com?user=Satyakush&hide_total_contributions=true&hide_border=true&background=0F172A&ring=38BDF8&fire=22D3EE&currStreakLabel=E2E8F0&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Current and longest GitHub contribution streak" />
-      </td>
-    </tr>
-  </table>
+  <img src="https://raw.githubusercontent.com/Satyakush/Satyakush/main/assets/contribution-streak.svg" alt="GitHub contribution streak" />
 </p>
 
 ---
