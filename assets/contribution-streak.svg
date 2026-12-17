@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="208" viewBox="0 0 540 208" role="img" aria-label="1,643 total contributions, current streak 1, longest streak 27">
+  <rect width="540" height="208" rx="8" fill="#0f172a"/>
+  <line x1="180" y1="20" x2="180" y2="188" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="360" y1="20" x2="360" y2="188" stroke="#cbd5e1" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f8fafc" text-anchor="middle">
+    <text x="90" y="77" font-size="31" font-weight="700">1,643</text>
+    <text x="90" y="119" font-size="15">Total Contributions</text>
+    <text x="90" y="151" font-size="13" fill="#94a3b8">Aug 18, 2023 - Present</text>
+    <text x="270" y="86" font-size="30" font-weight="700">1</text>
+    <text x="270" y="132" font-size="15" font-weight="700">Current Streak</text>
+    <text x="270" y="164" font-size="13" fill="#94a3b8">Dec 17</text>
+    <text x="450" y="77" font-size="31" font-weight="700">27</text>
+    <text x="450" y="119" font-size="15">Longest Streak</text>
+    <text x="450" y="151" font-size="13" fill="#94a3b8">Sep 22 - Oct 18</text>
+  </g>
+  <circle cx="270" cy="54" r="42" fill="none" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="270" cy="54" r="42" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-dasharray="222 42" transform="rotate(-90 270 54)"/>
+  <path d="M270 3 C264 13 264 17 270 22 C276 17 276 13 270 3Z" fill="#22d3ee"/>
+</svg>
